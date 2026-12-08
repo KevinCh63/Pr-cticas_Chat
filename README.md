@@ -47,6 +47,8 @@ Abre [LABORATORIO CHAT en localhost](http://localhost:5173). Si cambias las dire
 | Frontend y compilación | [frontend/README.md](frontend/README.md) |
 | Backend y cliente de terminal | [backend/README.md](backend/README.md) |
 | Pruebas integradas y capturas | [frontend/PRUEBAS.md](frontend/PRUEBAS.md) |
-| Informe del backend | [backend/INFORME.md](backend/INFORME.md) |
-| Colección Postman | [Chat API.postman_collection.json](backend/postman/Chat%20API.postman_collection.json) |
-# Pr-cticas_Chat
+| Informe técnico | [backend/INFORME.md](backend/INFORME.md) |
+| Informe final del backend | [Informe Backend Laboratorio Chat.docx](informes/Informe%20Backend%20Laboratorio%20Chat.docx) |
+| Informe final del frontend | [Informe Frontend Laboratorio Chat.docx](informes/Informe%20Frontend%20Laboratorio%20Chat.docx) |
+| Postman para pruebas manuales | [Chat API.postman_collection.json](backend/postman/Chat%20API.postman_collection.json) |
+| Postman con comprobaciones automatizadas | [Chat API pruebas.postman_collection.json](backend/postman/Chat%20API%20pruebas.postman_collection.json) |

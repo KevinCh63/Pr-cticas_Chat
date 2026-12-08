@@ -1,0 +1,9 @@
+# Material de trabajo y archivos temporales de Office
+/docx_work/
+~$*
+
+# Copias locales de informes y configuración retirados
+/backend/Informe_Chat_Sockets.docx
+/backend/INFORME-PRUEBAS-CHAT.pdf
+/backend/src/config/prisma.config.js
+/docker-compose.yaml
